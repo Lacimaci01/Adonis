@@ -1,6 +1,6 @@
 # Adonis
 
-A lightweight, compact browser developer toolkit that runs directly from the Chrome DevTools Console.
+A lightweight, open-source, compact browser developer toolkit that runs directly from the Chrome DevTools Console.
 
 ## Features
 
